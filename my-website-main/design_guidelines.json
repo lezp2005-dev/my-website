@@ -1,0 +1,104 @@
+{
+  "theme": "dark",
+  "archetype": "Archetype 4/5: Cinematic Monochrome Luxury (Apple/Tesla Inspired)",
+  "typography": {
+    "font_family_headings": "Outfit, sans-serif",
+    "font_family_body": "Manrope, sans-serif",
+    "headings": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tighter leading-none text-white",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-tight text-white",
+      "h3": "text-xl sm:text-2xl font-medium tracking-tight text-white",
+      "h4": "text-lg sm:text-xl font-medium text-white"
+    },
+    "body": {
+      "base": "text-base leading-relaxed text-zinc-400",
+      "small": "text-sm text-zinc-500",
+      "overline": "text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500"
+    }
+  },
+  "color_palette": {
+    "background": "#050505",
+    "surface": "#121212",
+    "border": "#27272A",
+    "primary_cta_bg": "#FFFFFF",
+    "primary_cta_text": "#000000",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "danger": "#FF3B30",
+    "success": "#34C759",
+    "whatsapp": "#25D366"
+  },
+  "spacing_and_layout": {
+    "general": "Generous spacing. p-8 to p-16 for main sections. mobile-first max-w-7xl mx-auto.",
+    "bento_grid": "grid-cols-1 md:grid-cols-12 gap-8",
+    "container_padding": "px-6 md:px-12",
+    "section_gap": "py-24 md:py-32"
+  },
+  "surfaces_and_micro_themes": {
+    "navbar": "Crystal Glass: bg-[#050505]/60 backdrop-blur-2xl border-b border-white/10 z-50 fixed w-full",
+    "cards": "Solid flat #121212 background with 1px border-white/5. Hover state: border-white/20 with a subtle -translate-y-1 transition.",
+    "buttons": "Rounded-full px-6 py-3 font-semibold transition-colors. Primary: bg-white text-black hover:bg-zinc-200. Secondary: bg-white/5 text-white border border-white/10 hover:bg-white/10",
+    "inputs": "bg-white/5 border border-white/10 rounded-lg focus:border-white/50 focus:ring-1 focus:ring-white/50 text-white placeholder-zinc-500"
+  },
+  "components_strategy": {
+    "hero_section": "Cinematic full height (min-h-[90vh]). Hero image placed absolutely behind a dark gradient overlay (bg-gradient-to-t from-[#050505] via-[#050505]/40 to-transparent). Minimalist stark white headline.",
+    "motorcycle_catalog": "Clean 3-column grid. Images cover the top half of the card and scale slightly on hover. Brand and model presented with sharp typographic hierarchy.",
+    "financing_calculator": "Neumorphic/Glassmorphic card embedded in the detail page. Real-time updates with large bold numbers for 'Ansuran Bulanan' (Monthly Installment).",
+    "floating_whatsapp": "Bottom-right corner floating button, standard WhatsApp green (#25D366) integrated gracefully with a dark backdrop-blur container.",
+    "admin_dashboard": "Strict Grid hierarchy. Compact spacing. Sidebar navigation. High-contrast data tables utilizing Shadcn UI but heavily styled for dark mode."
+  },
+  "media_and_assets": {
+    "hero_banners": [
+      {
+        "url": "https://images.unsplash.com/photo-1767274859042-b0f619b8bc36?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwxfHxwcmVtaXVtJTIwc3BvcnRiaWtlJTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzc4NzM0NzgxfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Sleek black motorcycle parked at dusk (Homepage Hero / Latar Belakang Utama)"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1709913472012-a0c243ca6cc9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwxfHxtb3RvcmN5Y2xlJTIwc2hvd3Jvb20lMjBtb2Rlcm4lMjBkYXJrfGVufDB8fHx8MTc3ODczNDc4Mnww&ixlib=rb-4.1.0&q=85",
+        "description": "Motorcycle headlights in the dark (Catalog Header / Promosi)"
+      }
+    ],
+    "motorcycles": [
+      {
+        "url": "https://images.unsplash.com/photo-1588486624469-ad668ac8e1d8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwyfHxwcmVtaXVtJTIwc3BvcnRiaWtlJTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzc4NzM0NzgxfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Man riding motorcycle at night (Sportbike / 250cc ke atas)"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1599179110897-2e0afe4a8b35?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxlbGVjdHJpYyUyMHNjb290ZXIlMjBkYXJrJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3Nzg3MzQ3OTN8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Motorcycle on night street (Electric Motorcycle / Skuter)"
+      }
+    ],
+    "details_and_closeups": [
+      {
+        "url": "https://images.unsplash.com/photo-1607942722522-aaa340f9c4e8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHw0fHxtb3RvcmN5Y2xlJTIwZW5naW5lJTIwY2xvc2UlMjB1cCUyMGRhcmt8ZW58MHx8fHwxNzc4NzM0NzkzfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Motorcycle side mirror close up grayscale (Details Gallery)"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1673153069781-a0b210f6232c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwyfHxtb3RvcmN5Y2xlJTIwZW5naW5lJTIwZW5naW5lJTIwY2xvc2UlMjB1cCUyMGRhcmt8ZW58MHx8fHwxNzc4NzM0NzkzfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Engine pipes closeup (Specs / Enjin)"
+      }
+    ],
+    "logos": [
+      {
+        "url": "https://images.unsplash.com/photo-1560976936-0c4e7b7b0974?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwxfHxob25kYSUyMGxvZ28lMjB3aGl0ZSUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzc4NzM0NzkzfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Honda emblem (Brands)"
+      }
+    ]
+  },
+  "motion_and_interactions": {
+    "hover_states": "Images scale up slightly (scale-105) inside a fixed hidden-overflow container. Buttons have a bg color shift.",
+    "page_load": "Framer Motion: Initial opacity 0, y 20, duration 0.6s, stagger children by 0.1s.",
+    "scroll_effects": "Lenis smooth scroll is MANDATORY for premium momentum. Sections fade in on scroll using framer-motion whileInView."
+  },
+  "instructions_to_main_agent": [
+    "Install and configure @phosphor-icons/react for premium duotone icons.",
+    "Install 'lenis' for smooth scrolling.",
+    "Ensure all text, labels, and copy are in Bahasa Melayu (Malay). Examples: 'Motosikal Bawah 250cc', 'Hubungi Kami', 'Ansuran Bulanan'.",
+    "Use standard raw HTML+Tailwind for the landing page sections to ensure fluid layouts. DO NOT use rigid Shadcn cards for marketing sections.",
+    "Implement the 'Financing Calculator' as a dynamic component on the detail page that immediately updates the Monthly Installment based on downpayment and duration inputs.",
+    "Ensure every interactive element has a data-testid attribute (e.g., data-testid='whatsapp-cta-button', data-testid='calc-calculate-button').",
+    "Hero image MUST use the provided high-res Unsplash URL and be placed behind a dark gradient overlay (bg-gradient-to-t from-[#050505] via-[#050505]/40 to-transparent).",
+    "For logos that cannot be found via the media array, use clean textual representations in uppercase with wide tracking (e.g., Y A M A H A). Do not use dummy placeholder images.",
+    "Use pure white text for active states and primary CTAs to create an Apple/Tesla-esque stark contrast on the dark grey background."
+  ]
+}
